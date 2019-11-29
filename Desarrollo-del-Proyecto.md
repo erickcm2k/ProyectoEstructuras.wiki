@@ -12,6 +12,6 @@ Implementamos una función que creara los códigos de barras de un producto ingr
 
 Una vez que tuvimos las estructuras de datos lista ligada y árbol AVL , así como la función generadora de códigos implementadas, lo siguiente fue ajustarlas a nuestro proyecto; cambiando los datos que recibían e ideando el flujo de trabajo lógico que estas realizarían.
 
-### Quinta Fase: Desarrollo de un menú
+### Cuarta Fase: Desarrollo de un menú
 
 En esta última fase del proyecto procedimos a desarrollar un menú para la interacción del usuario con el programa. Corregimos los últimos detalles del proyecto, previo a su entrega
